@@ -1,4 +1,4 @@
-### Hey 👋🏽, I'm [AMAR!](https://github.com/amarprakashchaubey/) 
+l### Hey 👋🏽, I'm [AMAR!](https://github.com/amarprakashchaubey/) 
 
 <br/>
 
@@ -20,7 +20,7 @@ I have completed my master's in Computer Application.
   
 **Talking about Personal Stuffs:**
 
-- 👨🏽‍💻 I’m currently working as FrontEnd Developer;
+- 👨🏽‍💻 I’m currently working as FullStack (.net core + Angular) Developer;
 - 🌱 I have experiance of Angular, JavaScript, TypeScript, HTML, CSS3, C#, .Net Core, MVC, ASP .Net, Bootstrap, Material UI; 
 - 💬 I love to discuss with anyone but relevance exists.
 - 📫 Seeking for the opportunities. If you have any then please email me: amarprakashchaubey@outlook.com;
